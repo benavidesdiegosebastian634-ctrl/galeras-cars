@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -35,11 +35,7 @@
                     <div class="card-body p-0">
                         <!-- Nested Row within Card Body -->
                         <div class="row">
-                               <div class="card o-hidden border-0 shadow-lg my-5">
-                    <div class="card-body p-0">
-                        <!-- Nested Row within Card Body -->
-                        <div class="row">
-                      <div class="col-lg-6 d-none d-lg-block">
+                            <div class="col-lg-6 d-none d-lg-block">
     <img src="img/image.png"
          style="width:100%; height:100%; object-fit:cover;">
 </div>
